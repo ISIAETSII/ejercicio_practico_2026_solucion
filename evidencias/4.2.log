@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.7.0
+rootdir: /app
+configfile: pyproject.toml
+collected 11 items
+
+app/features/auth/tests/test_routes.py ........                          [ 72%]
+app/features/auth/tests/test_services.py ...                             [100%]
+
+============================== 11 passed in 1.40s ==============================
