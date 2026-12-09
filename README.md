@@ -1,3 +1,8 @@
+> **Examen práctico del 10 de diciembre de 2026 resuelto (Última completada).** La solución, pregunta
+> por pregunta y con el código de cada apartado, está en **[SOLUCION.md](SOLUCION.md)**. Las evidencias
+> están en [evidencias/](evidencias/), y el código, en los commits de la rama `ultima-completada`, ya
+> fusionada en `main` con la etiqueta `v1.12.0`. Lo que sigue es el README original de Listo.
+
 # Listo
 
 **Listo** es el proyecto base de la asignatura. Es un gestor de tareas pequeño, hecho con Flask y MariaDB,
