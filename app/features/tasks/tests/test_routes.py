@@ -104,3 +104,23 @@ def test_post_without_csrf_token_is_rejected(app, logged_client, user):
     assert logged_client.post(f"/tasks/{task.id}/delete").status_code == 400
     assert logged_client.post(f"/api/tasks/{task.id}/toggle").status_code == 400
     assert services.list_tasks(user) == [task]
+
+
+def test_api_last_done(logged_client, user):
+    services.toggle_task(services.create_task(user, "Primera completada"))
+    second = services.toggle_task(services.create_task(user, "Segunda completada"))
+    services.create_task(user, "Pendiente")
+
+    response = logged_client.get("/api/tasks/last-done")
+
+    assert response.status_code == 200
+    assert response.get_json()["id"] == second.id
+
+
+def test_api_last_done_without_done_tasks(logged_client, user):
+    services.create_task(user, "Pendiente")
+
+    response = logged_client.get("/api/tasks/last-done")
+
+    assert response.status_code == 404
+    assert response.get_json() == {"error": "No hay tareas completadas."}
