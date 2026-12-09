@@ -21,6 +21,14 @@ def list_tasks(user):
     return db.session.scalars(query).all()
 
 
+def get_last_done_task(user):
+    """La tarea completada más reciente del usuario, o None si no tiene ninguna completada.
+    list_tasks deja las completadas al final, de la más reciente a la más antigua y, con la
+    misma fecha, de mayor a menor id, así que la buscada es la primera completada."""
+    done = [task for task in list_tasks(user) if task.done]
+    return done[0] if done else None
+
+
 def get_task(user, task_id):
     """Una tarea concreta del usuario, o None si no existe o pertenece a otra persona."""
     task = db.session.get(Task, task_id)

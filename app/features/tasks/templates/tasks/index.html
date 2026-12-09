@@ -10,9 +10,12 @@
       <span class="badge text-bg-success" id="done-count">{{ done }}</span> completadas
     </p>
   </div>
-  <a href="{{ url_for('tasks.create') }}" class="btn btn-primary">
-    <i class="bi bi-plus-lg me-1"></i>Nueva tarea
-  </a>
+  <div class="d-flex gap-2">
+    <button id="last-done" type="button" class="btn btn-outline-success{% if not done %} d-none{% endif %}">Última completada</button>
+    <a href="{{ url_for('tasks.create') }}" class="btn btn-primary">
+      <i class="bi bi-plus-lg me-1"></i>Nueva tarea
+    </a>
+  </div>
 </div>
 
 {% if tasks %}

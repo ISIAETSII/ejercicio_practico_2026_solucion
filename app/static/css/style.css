@@ -39,3 +39,8 @@ body {
   text-decoration: line-through;
   color: #6c757d;
 }
+
+/* Tarea completada más reciente (botón Última completada) */
+.task-last {
+  background-color: #d1e7dd;
+}

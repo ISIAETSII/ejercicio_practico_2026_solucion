@@ -9,6 +9,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const csrfToken = document.querySelector('meta[name="csrf-token"]').content;
   // Dirección base de la aplicación: vacía en tu máquina y /listo en isia.us.es/listo
   const root = document.querySelector('meta[name="script-root"]').content;
+  // Botón Última completada: resalta la tarea completada más reciente
+  const lastDoneButton = document.getElementById("last-done");
 
   document.querySelectorAll("[data-task-toggle]").forEach((checkbox) => {
     checkbox.addEventListener("change", async () => {
@@ -35,10 +37,24 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  lastDoneButton.addEventListener("click", async () => {
+    const response = await fetch(`${root}/api/tasks/last-done`);
+    if (response.status === 404) {
+      alert("No hay tareas completadas.");
+      return;
+    }
+    const task = await response.json();
+    document.querySelectorAll(".task-last").forEach((item) => item.classList.remove("task-last"));
+    const checkbox = document.querySelector(`[data-task-toggle="${task.id}"]`);
+    checkbox.closest("[data-task-item]").classList.add("task-last");
+    checkbox.focus();
+  });
+
   function updateCounters() {
     const total = document.querySelectorAll("[data-task-item]").length;
     const done = document.querySelectorAll("[data-task-item].task-done").length;
     document.getElementById("pending-count").textContent = total - done;
     document.getElementById("done-count").textContent = done;
+    lastDoneButton.classList.toggle("d-none", done === 0);
   }
 });
