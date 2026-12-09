@@ -1,0 +1,288 @@
+[CI/test-1] ⭐ Run Set up job
+[CI/test-2] ⭐ Run Set up job
+[CI/test-1] 🚀  Start image=catthehacker/ubuntu:act-24.04
+[CI/test-2] 🚀  Start image=catthehacker/ubuntu:act-24.04
+[CI/test-2]   🐳  docker pull image=catthehacker/ubuntu:act-24.04 platform= username= forcePull=true
+[CI/test-1]   🐳  docker pull image=catthehacker/ubuntu:act-24.04 platform= username= forcePull=true
+[CI/test-1]   🐳  docker create image=catthehacker/ubuntu:act-24.04 platform= entrypoint=["tail" "-f" "/dev/null"] cmd=[] network="host"
+[CI/test-2]   🐳  docker create image=catthehacker/ubuntu:act-24.04 platform= entrypoint=["tail" "-f" "/dev/null"] cmd=[] network="host"
+[CI/test-1]   🐳  docker run image=catthehacker/ubuntu:act-24.04 platform= entrypoint=["tail" "-f" "/dev/null"] cmd=[] network="host"
+[CI/test-2]   🐳  docker run image=catthehacker/ubuntu:act-24.04 platform= entrypoint=["tail" "-f" "/dev/null"] cmd=[] network="host"
+[CI/test-1]   🐳  docker exec cmd=[node --no-warnings -e console.log(process.execPath)] user= workdir=
+[CI/test-2]   🐳  docker exec cmd=[node --no-warnings -e console.log(process.execPath)] user= workdir=
+[CI/test-1]   ✅  Success - Set up job
+[CI/test-2]   ✅  Success - Set up job
+[CI/test-1]   ☁  git clone 'https://github.com/actions/setup-python' # ref=v6
+[CI/test-2]   ☁  git clone 'https://github.com/actions/setup-python' # ref=v6
+[CI/test-1] Non-terminating error while running 'git clone': some refs were not updated
+[CI/test-1] 🧪  Matrix: map[python-version:3.13]
+[CI/test-1] ⭐ Run Main Descargar el código
+[CI/test-1]   🐳  docker cp src=/home/drorganvidez/Escritorio/examenes_isia/examen_isia_drorganvidez/. dst=/home/drorganvidez/Escritorio/examenes_isia/examen_isia_drorganvidez
+[CI/test-1]   ✅  Success - Main Descargar el código [26.625122ms]
+[CI/test-1] ⭐ Run Main Instalar Python
+[CI/test-1]   🐳  docker cp src=/home/drorganvidez/.cache/act/actions-setup-python@v6/ dst=/var/run/act/actions/actions-setup-python@v6/
+[CI/test-1]   🐳  docker exec cmd=[/opt/acttoolcache/node/24.23.0/x64/bin/node /var/run/act/actions/actions-setup-python@v6/dist/setup/index.js] user= workdir=
+[CI/test-2] Non-terminating error while running 'git clone': some refs were not updated
+[CI/test-2] 🧪  Matrix: map[python-version:3.14]
+[CI/test-2] ⭐ Run Main Descargar el código
+[CI/test-1]   ❓  ::group::Installed versions
+[CI/test-2]   🐳  docker cp src=/home/drorganvidez/Escritorio/examenes_isia/examen_isia_drorganvidez/. dst=/home/drorganvidez/Escritorio/examenes_isia/examen_isia_drorganvidez
+[CI/test-1]   | Successfully set up CPython (3.13.16)
+[CI/test-1]   ❓  ::endgroup::
+[CI/test-2]   ✅  Success - Main Descargar el código [27.915716ms]
+[CI/test-1]   | [command]/opt/hostedtoolcache/Python/3.13.16/x64/bin/pip cache dir
+[CI/test-2] ⭐ Run Main Instalar Python
+[CI/test-2]   🐳  docker cp src=/home/drorganvidez/.cache/act/actions-setup-python@v6/ dst=/var/run/act/actions/actions-setup-python@v6/
+[CI/test-1]   | /root/.cache/pip
+[CI/test-1]   ⚙  ***
+[CI/test-1]   | Cache Size: ~0 MB (41197 B)
+[CI/test-1]   | [command]/usr/bin/tar -xf /tmp/8cf6b85b-f9d4-4ad8-9b0d-c14c78a5a599/cache.tzst -P -C /home/drorganvidez/Escritorio/examenes_isia/examen_isia_drorganvidez --use-compress-program unzstd
+[CI/test-1]   | Cache restored successfully
+[CI/test-1]   | Cache restored from key: setup-python-linux-x64-24.04-ubuntu-python-3.13.16-pip-cd40d1533c9f5ab40ea4a7ca6952f030bb69896bb561965f0545f57d4ea04319
+[CI/test-1]   ❓ add-matcher /run/act/actions/actions-setup-python@v6/.github/python.json
+[CI/test-1]   ✅  Success - Main Instalar Python [512.622952ms]
+[CI/test-1]   ⚙  ::set-env:: Python2_ROOT_DIR=/opt/hostedtoolcache/Python/3.13.16/x64
+[CI/test-1]   ⚙  ::set-env:: Python3_ROOT_DIR=/opt/hostedtoolcache/Python/3.13.16/x64
+[CI/test-1]   ⚙  ::set-env:: LD_LIBRARY_PATH=/opt/hostedtoolcache/Python/3.13.16/x64/lib
+[CI/test-1]   ⚙  ::set-env:: pythonLocation=/opt/hostedtoolcache/Python/3.13.16/x64
+[CI/test-1]   ⚙  ::set-env:: PKG_CONFIG_PATH=/opt/hostedtoolcache/Python/3.13.16/x64/lib/pkgconfig
+[CI/test-1]   ⚙  ::set-env:: Python_ROOT_DIR=/opt/hostedtoolcache/Python/3.13.16/x64
+[CI/test-1]   ⚙  ::set-output:: cache-hit=false
+[CI/test-1]   ⚙  ::set-output:: python-version=3.13.16
+[CI/test-1]   ⚙  ::set-output:: python-path=/opt/hostedtoolcache/Python/3.13.16/x64/bin/python
+[CI/test-1]   ⚙  ::add-path:: /opt/hostedtoolcache/Python/3.13.16/x64
+[CI/test-1]   ⚙  ::add-path:: /opt/hostedtoolcache/Python/3.13.16/x64/bin
+[CI/test-1] ⭐ Run Main Instalar dependencias
+[CI/test-1]   🐳  docker exec cmd=[bash -e /var/run/act/workflow/2] user= workdir=
+[CI/test-2]   🐳  docker exec cmd=[/opt/acttoolcache/node/24.23.0/x64/bin/node /var/run/act/actions/actions-setup-python@v6/dist/setup/index.js] user= workdir=
+[CI/test-2]   ❓  ::group::Installed versions
+[CI/test-2]   | Successfully set up CPython (3.14.11)
+[CI/test-2]   ❓  ::endgroup::
+[CI/test-2]   | [command]/opt/hostedtoolcache/Python/3.14.11/x64/bin/pip cache dir
+[CI/test-1]   | Requirement already satisfied: Flask==3.1.3 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from -r requirements.txt (line 4)) (3.1.3)
+[CI/test-1]   | Requirement already satisfied: Flask-SQLAlchemy==3.1.1 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from -r requirements.txt (line 5)) (3.1.1)
+[CI/test-1]   | Requirement already satisfied: Flask-Login==0.6.3 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from -r requirements.txt (line 6)) (0.6.3)
+[CI/test-1]   | Requirement already satisfied: Flask-WTF==1.3.0 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from -r requirements.txt (line 7)) (1.3.0)
+[CI/test-1]   | Requirement already satisfied: email-validator==2.3.0 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from -r requirements.txt (line 8)) (2.3.0)
+[CI/test-1]   | Requirement already satisfied: PyMySQL==1.2.0 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from -r requirements.txt (line 11)) (1.2.0)
+[CI/test-1]   | Requirement already satisfied: python-dotenv==1.2.3 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from -r requirements.txt (line 14)) (1.2.3)
+[CI/test-1]   | Requirement already satisfied: pytest==9.1.1 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from -r requirements.txt (line 17)) (9.1.1)
+[CI/test-1]   | Requirement already satisfied: ruff==0.16.6 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from -r requirements.txt (line 18)) (0.16.6)
+[CI/test-1]   | Requirement already satisfied: gunicorn==26.2.0 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from -r requirements.txt (line 21)) (26.2.0)
+[CI/test-1]   | Requirement already satisfied: blinker>=1.9.0 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from Flask==3.1.3->-r requirements.txt (line 4)) (1.9.0)
+[CI/test-1]   | Requirement already satisfied: click>=8.1.3 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from Flask==3.1.3->-r requirements.txt (line 4)) (8.5.0)
+[CI/test-1]   | Requirement already satisfied: itsdangerous>=2.2.0 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from Flask==3.1.3->-r requirements.txt (line 4)) (2.2.0)
+[CI/test-1]   | Requirement already satisfied: jinja2>=3.1.2 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from Flask==3.1.3->-r requirements.txt (line 4)) (3.1.6)
+[CI/test-1]   | Requirement already satisfied: markupsafe>=2.1.1 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from Flask==3.1.3->-r requirements.txt (line 4)) (3.0.4)
+[CI/test-1]   | Requirement already satisfied: werkzeug>=3.1.0 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from Flask==3.1.3->-r requirements.txt (line 4)) (3.1.9)
+[CI/test-1]   | Requirement already satisfied: sqlalchemy>=2.0.16 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from Flask-SQLAlchemy==3.1.1->-r requirements.txt (line 5)) (2.1.9)
+[CI/test-1]   | Requirement already satisfied: wtforms in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from Flask-WTF==1.3.0->-r requirements.txt (line 7)) (3.3.2)
+[CI/test-1]   | Requirement already satisfied: dnspython>=2.0.0 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from email-validator==2.3.0->-r requirements.txt (line 8)) (2.9.2)
+[CI/test-1]   | Requirement already satisfied: idna>=2.0.0 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from email-validator==2.3.0->-r requirements.txt (line 8)) (3.20)
+[CI/test-1]   | Requirement already satisfied: iniconfig>=1.0.1 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from pytest==9.1.1->-r requirements.txt (line 17)) (2.3.1)
+[CI/test-1]   | Requirement already satisfied: packaging>=22 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from pytest==9.1.1->-r requirements.txt (line 17)) (26.3)
+[CI/test-1]   | Requirement already satisfied: pluggy<2,>=1.5 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from pytest==9.1.1->-r requirements.txt (line 17)) (1.7.0)
+[CI/test-1]   | Requirement already satisfied: pygments>=2.7.2 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from pytest==9.1.1->-r requirements.txt (line 17)) (2.21.0)
+[CI/test-1]   | Requirement already satisfied: typing-extensions>=4.6.0 in /opt/hostedtoolcache/Python/3.13.16/x64/lib/python3.13/site-packages (from sqlalchemy>=2.0.16->Flask-SQLAlchemy==3.1.1->-r requirements.txt (line 5)) (4.16.0)
+[CI/test-2]   | /root/.cache/pip
+[CI/test-2]   ⚙  ***
+[CI/test-1]   | WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[CI/test-1]   | 
+[CI/test-1]   | [notice] A new release of pip is available: 26.2.1 -> 26.3
+[CI/test-1]   | [notice] To update, run: pip install --upgrade pip
+[CI/test-2]   | Cache Size: ~21 MB (22286452 B)
+[CI/test-2]   | [command]/usr/bin/tar -xf /tmp/144a8deb-3326-4bed-acc3-45af553f7fc6/cache.tzst -P -C /home/drorganvidez/Escritorio/examenes_isia/examen_isia_drorganvidez --use-compress-program unzstd
+[CI/test-1]   ✅  Success - Main Instalar dependencias [347.632908ms]
+[CI/test-2]   | Cache restored successfully
+[CI/test-2]   | Cache restored from key: setup-python-linux-x64-24.04-ubuntu-python-3.14.11-pip-cd40d1533c9f5ab40ea4a7ca6952f030bb69896bb561965f0545f57d4ea04319
+[CI/test-2]   ❓ add-matcher /run/act/actions/actions-setup-python@v6/.github/python.json
+[CI/test-2]   ✅  Success - Main Instalar Python [545.94863ms]
+[CI/test-2]   ⚙  ::set-env:: pythonLocation=/opt/hostedtoolcache/Python/3.14.11/x64
+[CI/test-2]   ⚙  ::set-env:: PKG_CONFIG_PATH=/opt/hostedtoolcache/Python/3.14.11/x64/lib/pkgconfig
+[CI/test-2]   ⚙  ::set-env:: Python_ROOT_DIR=/opt/hostedtoolcache/Python/3.14.11/x64
+[CI/test-2]   ⚙  ::set-env:: Python2_ROOT_DIR=/opt/hostedtoolcache/Python/3.14.11/x64
+[CI/test-2]   ⚙  ::set-env:: Python3_ROOT_DIR=/opt/hostedtoolcache/Python/3.14.11/x64
+[CI/test-2]   ⚙  ::set-env:: LD_LIBRARY_PATH=/opt/hostedtoolcache/Python/3.14.11/x64/lib
+[CI/test-1] ⭐ Run Main Linter
+[CI/test-2]   ⚙  ::set-output:: python-version=3.14.11
+[CI/test-2]   ⚙  ::set-output:: python-path=/opt/hostedtoolcache/Python/3.14.11/x64/bin/python
+[CI/test-2]   ⚙  ::set-output:: cache-hit=false
+[CI/test-2]   ⚙  ::add-path:: /opt/hostedtoolcache/Python/3.14.11/x64
+[CI/test-2]   ⚙  ::add-path:: /opt/hostedtoolcache/Python/3.14.11/x64/bin
+[CI/test-1]   🐳  docker exec cmd=[bash -e /var/run/act/workflow/3] user= workdir=
+[CI/test-2] ⭐ Run Main Instalar dependencias
+[CI/test-2]   🐳  docker exec cmd=[bash -e /var/run/act/workflow/2] user= workdir=
+[CI/test-1]   | All checks passed!
+[CI/test-1]   ✅  Success - Main Linter [59.982344ms]
+[CI/test-1] ⭐ Run Main Formato
+[CI/test-1]   🐳  docker exec cmd=[bash -e /var/run/act/workflow/4] user= workdir=
+[CI/test-1]   | 31 files already formatted
+[CI/test-1]   ✅  Success - Main Formato [38.16566ms]
+[CI/test-1] ⭐ Run Main Tests
+[CI/test-1]   🐳  docker exec cmd=[bash -e /var/run/act/workflow/5] user= workdir=
+[CI/test-2]   | Requirement already satisfied: Flask==3.1.3 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from -r requirements.txt (line 4)) (3.1.3)
+[CI/test-2]   | Requirement already satisfied: Flask-SQLAlchemy==3.1.1 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from -r requirements.txt (line 5)) (3.1.1)
+[CI/test-2]   | Requirement already satisfied: Flask-Login==0.6.3 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from -r requirements.txt (line 6)) (0.6.3)
+[CI/test-2]   | Requirement already satisfied: Flask-WTF==1.3.0 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from -r requirements.txt (line 7)) (1.3.0)
+[CI/test-2]   | Requirement already satisfied: email-validator==2.3.0 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from -r requirements.txt (line 8)) (2.3.0)
+[CI/test-2]   | Requirement already satisfied: PyMySQL==1.2.0 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from -r requirements.txt (line 11)) (1.2.0)
+[CI/test-2]   | Requirement already satisfied: python-dotenv==1.2.3 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from -r requirements.txt (line 14)) (1.2.3)
+[CI/test-2]   | Requirement already satisfied: pytest==9.1.1 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from -r requirements.txt (line 17)) (9.1.1)
+[CI/test-2]   | Requirement already satisfied: ruff==0.16.6 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from -r requirements.txt (line 18)) (0.16.6)
+[CI/test-2]   | Requirement already satisfied: gunicorn==26.2.0 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from -r requirements.txt (line 21)) (26.2.0)
+[CI/test-2]   | Requirement already satisfied: blinker>=1.9.0 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from Flask==3.1.3->-r requirements.txt (line 4)) (1.9.0)
+[CI/test-2]   | Requirement already satisfied: click>=8.1.3 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from Flask==3.1.3->-r requirements.txt (line 4)) (8.5.1)
+[CI/test-2]   | Requirement already satisfied: itsdangerous>=2.2.0 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from Flask==3.1.3->-r requirements.txt (line 4)) (2.2.0)
+[CI/test-2]   | Requirement already satisfied: jinja2>=3.1.2 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from Flask==3.1.3->-r requirements.txt (line 4)) (3.1.6)
+[CI/test-2]   | Requirement already satisfied: markupsafe>=2.1.1 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from Flask==3.1.3->-r requirements.txt (line 4)) (3.0.4)
+[CI/test-2]   | Requirement already satisfied: werkzeug>=3.1.0 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from Flask==3.1.3->-r requirements.txt (line 4)) (3.1.9)
+[CI/test-2]   | Requirement already satisfied: sqlalchemy>=2.0.16 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from Flask-SQLAlchemy==3.1.1->-r requirements.txt (line 5)) (2.1.10)
+[CI/test-2]   | Requirement already satisfied: wtforms in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from Flask-WTF==1.3.0->-r requirements.txt (line 7)) (3.3.2)
+[CI/test-2]   | Requirement already satisfied: dnspython>=2.0.0 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from email-validator==2.3.0->-r requirements.txt (line 8)) (2.9.2)
+[CI/test-2]   | Requirement already satisfied: idna>=2.0.0 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from email-validator==2.3.0->-r requirements.txt (line 8)) (3.21)
+[CI/test-2]   | Requirement already satisfied: iniconfig>=1.0.1 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from pytest==9.1.1->-r requirements.txt (line 17)) (2.3.1)
+[CI/test-2]   | Requirement already satisfied: packaging>=22 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from pytest==9.1.1->-r requirements.txt (line 17)) (26.4)
+[CI/test-2]   | Requirement already satisfied: pluggy<2,>=1.5 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from pytest==9.1.1->-r requirements.txt (line 17)) (1.7.0)
+[CI/test-2]   | Requirement already satisfied: pygments>=2.7.2 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from pytest==9.1.1->-r requirements.txt (line 17)) (2.21.0)
+[CI/test-2]   | Requirement already satisfied: typing-extensions>=4.6.0 in /opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages (from sqlalchemy>=2.0.16->Flask-SQLAlchemy==3.1.1->-r requirements.txt (line 5)) (4.16.0)
+[CI/test-2]   | WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[CI/test-2]   ✅  Success - Main Instalar dependencias [341.207127ms]
+[CI/test-2] ⭐ Run Main Linter
+[CI/test-2]   🐳  docker exec cmd=[bash -e /var/run/act/workflow/3] user= workdir=
+[CI/test-2]   | All checks passed!
+[CI/test-2]   ✅  Success - Main Linter [45.334644ms]
+[CI/test-2] ⭐ Run Main Formato
+[CI/test-2]   🐳  docker exec cmd=[bash -e /var/run/act/workflow/4] user= workdir=
+[CI/test-2]   | 31 files already formatted
+[CI/test-2]   ✅  Success - Main Formato [39.997819ms]
+[CI/test-2] ⭐ Run Main Tests
+[CI/test-2]   🐳  docker exec cmd=[bash -e /var/run/act/workflow/5] user= workdir=
+[CI/test-1]   | ============================= test session starts ==============================
+[CI/test-1]   | platform linux -- Python 3.13.16, pytest-9.1.1, pluggy-1.7.0
+[CI/test-1]   | rootdir: /home/drorganvidez/Escritorio/examenes_isia/examen_isia_drorganvidez
+[CI/test-1]   | configfile: pyproject.toml
+[CI/test-1]   | testpaths: app
+[CI/test-1]   | plugins: platformdirs-4.13.0
+[CI/test-1]   | collected 34 items
+[CI/test-1]   | 
+[CI/test-2]   | ============================= test session starts ==============================
+[CI/test-2]   | platform linux -- Python 3.14.11, pytest-9.1.1, pluggy-1.7.0
+[CI/test-2]   | rootdir: /home/drorganvidez/Escritorio/examenes_isia/examen_isia_drorganvidez
+[CI/test-2]   | configfile: pyproject.toml
+[CI/test-2]   | testpaths: app
+[CI/test-2]   | collected 34 items
+[CI/test-2]   | 
+[CI/test-1]   | app/features/auth/tests/test_routes.py ........                          [ 23%]
+[CI/test-2]   | app/features/auth/tests/test_routes.py ........                          [ 23%]
+[CI/test-1]   | app/features/auth/tests/test_services.py ...                             [ 32%]
+[CI/test-1]   | app/features/home/tests/test_routes.py ...                               [ 41%]
+[CI/test-2]   | app/features/auth/tests/test_services.py ...                             [ 32%]
+[CI/test-2]   | app/features/home/tests/test_routes.py ...                               [ 41%]
+[CI/test-1]   | app/features/tasks/tests/test_routes.py .............                    [ 79%]
+[CI/test-2]   | app/features/tasks/tests/test_routes.py .............                    [ 79%]
+[CI/test-1]   | app/features/tasks/tests/test_seeders.py ..                              [ 85%]
+[CI/test-2]   | app/features/tasks/tests/test_seeders.py ..                              [ 85%]
+[CI/test-1]   | app/features/tasks/tests/test_services.py .....                          [100%]
+[CI/test-1]   | 
+[CI/test-1]   | ============================== 34 passed in 3.83s ==============================
+[CI/test-1]   ✅  Success - Main Tests [4.335203036s]
+[CI/test-1] ⭐ Run Main Versiones
+[CI/test-1]   🐳  docker exec cmd=[bash -e /var/run/act/workflow/6] user= workdir=
+[CI/test-1]   | Package           Version
+[CI/test-1]   | ----------------- -------
+[CI/test-1]   | black             26.10.1
+[CI/test-1]   | blinker           1.9.0
+[CI/test-1]   | click             8.5.0
+[CI/test-1]   | dnspython         2.9.2
+[CI/test-1]   | email-validator   2.3.0
+[CI/test-1]   | flake8            7.4.1
+[CI/test-1]   | Flake8-pyproject  1.2.4
+[CI/test-1]   | Flask             3.1.3
+[CI/test-1]   | Flask-Login       0.6.3
+[CI/test-1]   | Flask-SQLAlchemy  3.1.1
+[CI/test-1]   | Flask-WTF         1.3.0
+[CI/test-1]   | gunicorn          26.2.0
+[CI/test-1]   | idna              3.20
+[CI/test-1]   | iniconfig         2.3.1
+[CI/test-1]   | isort             9.0.2
+[CI/test-1]   | itsdangerous      2.2.0
+[CI/test-1]   | Jinja2            3.1.6
+[CI/test-1]   | MarkupSafe        3.0.4
+[CI/test-1]   | mccabe            0.7.0
+[CI/test-1]   | mypy_extensions   1.1.0
+[CI/test-1]   | packaging         26.3
+[CI/test-1]   | pathspec          1.1.1
+[CI/test-1]   | pip               26.2.1
+[CI/test-1]   | platformdirs      4.13.0
+[CI/test-1]   | pluggy            1.7.0
+[CI/test-1]   | pycodestyle       2.15.0
+[CI/test-1]   | pyflakes          4.0.3
+[CI/test-1]   | Pygments          2.21.0
+[CI/test-1]   | PyMySQL           1.2.0
+[CI/test-1]   | pytest            9.1.1
+[CI/test-1]   | python-dotenv     1.2.3
+[CI/test-1]   | pytokens          0.4.1
+[CI/test-1]   | ruff              0.16.6
+[CI/test-1]   | SQLAlchemy        2.1.9
+[CI/test-1]   | typing_extensions 4.16.0
+[CI/test-1]   | Werkzeug          3.1.9
+[CI/test-1]   | WTForms           3.3.2
+[CI/test-1]   ✅  Success - Main Versiones [186.10333ms]
+[CI/test-1] ⭐ Run Post Instalar Python
+[CI/test-1]   🐳  docker exec cmd=[/opt/acttoolcache/node/24.23.0/x64/bin/node /var/run/act/actions/actions-setup-python@v6/dist/cache-save/index.js] user= workdir=
+[CI/test-2]   | app/features/tasks/tests/test_services.py .....                          [100%]
+[CI/test-2]   | 
+[CI/test-2]   | ============================== 34 passed in 3.83s ==============================
+[CI/test-1]   | [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/drorganvidez/Escritorio/examenes_isia/examen_isia_drorganvidez --files-from manifest.txt --use-compress-program zstdmt
+[CI/test-1]   | Cache Size: ~0 MB (41204 B)
+[CI/test-1]   | Cache saved successfully
+[CI/test-1]   | Cache saved with the key: setup-python-Linux-x64-24.04-Ubuntu-python-3.13.16-pip-cd40d1533c9f5ab40ea4a7ca6952f030bb69896bb561965f0545f57d4ea04319
+[CI/test-1]   ✅  Success - Post Instalar Python [131.165698ms]
+[CI/test-1] ⭐ Run Complete job
+[CI/test-1] Cleaning up container for job test
+[CI/test-2]   ✅  Success - Main Tests [4.332182934s]
+[CI/test-2] ⭐ Run Main Versiones
+[CI/test-2]   🐳  docker exec cmd=[bash -e /var/run/act/workflow/6] user= workdir=
+[CI/test-1]   ✅  Success - Complete job
+[CI/test-1] 🏁  Job succeeded
+[CI/test-2]   | Package           Version
+[CI/test-2]   | ----------------- -------
+[CI/test-2]   | blinker           1.9.0
+[CI/test-2]   | click             8.5.1
+[CI/test-2]   | dnspython         2.9.2
+[CI/test-2]   | email-validator   2.3.0
+[CI/test-2]   | Flask             3.1.3
+[CI/test-2]   | Flask-Login       0.6.3
+[CI/test-2]   | Flask-SQLAlchemy  3.1.1
+[CI/test-2]   | Flask-WTF         1.3.0
+[CI/test-2]   | gunicorn          26.2.0
+[CI/test-2]   | idna              3.21
+[CI/test-2]   | iniconfig         2.3.1
+[CI/test-2]   | itsdangerous      2.2.0
+[CI/test-2]   | Jinja2            3.1.6
+[CI/test-2]   | MarkupSafe        3.0.4
+[CI/test-2]   | packaging         26.4
+[CI/test-2]   | pip               26.3
+[CI/test-2]   | pluggy            1.7.0
+[CI/test-2]   | Pygments          2.21.0
+[CI/test-2]   | PyMySQL           1.2.0
+[CI/test-2]   | pytest            9.1.1
+[CI/test-2]   | python-dotenv     1.2.3
+[CI/test-2]   | ruff              0.16.6
+[CI/test-2]   | SQLAlchemy        2.1.10
+[CI/test-2]   | typing_extensions 4.16.0
+[CI/test-2]   | Werkzeug          3.1.9
+[CI/test-2]   | WTForms           3.3.2
+[CI/test-2]   ✅  Success - Main Versiones [169.866674ms]
+[CI/test-2] ⭐ Run Post Instalar Python
+[CI/test-2]   🐳  docker exec cmd=[/opt/acttoolcache/node/24.23.0/x64/bin/node /var/run/act/actions/actions-setup-python@v6/dist/cache-save/index.js] user= workdir=
+[CI/test-2]   | [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/drorganvidez/Escritorio/examenes_isia/examen_isia_drorganvidez --files-from manifest.txt --use-compress-program zstdmt
+[CI/test-2]   | Cache Size: ~21 MB (22282502 B)
+[CI/test-2]   | Cache saved successfully
+[CI/test-2]   | Cache saved with the key: setup-python-Linux-x64-24.04-Ubuntu-python-3.14.11-pip-cd40d1533c9f5ab40ea4a7ca6952f030bb69896bb561965f0545f57d4ea04319
+[CI/test-2]   ✅  Success - Post Instalar Python [178.19348ms]
+[CI/test-2] ⭐ Run Complete job
+[CI/test-2] Cleaning up container for job test
+[CI/test-2]   ✅  Success - Complete job
+[CI/test-2] 🏁  Job succeeded
+

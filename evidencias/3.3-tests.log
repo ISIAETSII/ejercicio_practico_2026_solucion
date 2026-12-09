@@ -1,0 +1,15 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.15, pytest-9.1.1, pluggy-1.7.0
+rootdir: /home/drorganvidez/Escritorio/examenes_isia/examen_isia_drorganvidez
+configfile: pyproject.toml
+testpaths: app
+collected 34 items
+
+app/features/auth/tests/test_routes.py ........                          [ 23%]
+app/features/auth/tests/test_services.py ...                             [ 32%]
+app/features/home/tests/test_routes.py ...                               [ 41%]
+app/features/tasks/tests/test_routes.py .............                    [ 79%]
+app/features/tasks/tests/test_seeders.py ..                              [ 85%]
+app/features/tasks/tests/test_services.py .....                          [100%]
+
+============================== 34 passed in 3.60s ==============================
