@@ -19,6 +19,15 @@ def list_tasks():
     return jsonify([task.to_dict() for task in tasks])
 
 
+@tasks_api_bp.route("/last-done")  # GET /api/tasks/last-done
+@login_required
+def last_done():
+    task = services.get_last_done_task(current_user)
+    if task is None:
+        return jsonify(error="No hay tareas completadas."), 404
+    return jsonify(task.to_dict())
+
+
 @tasks_api_bp.route("/<int:task_id>/toggle", methods=["POST"])  # POST /api/tasks/3/toggle
 @login_required
 def toggle(task_id):
